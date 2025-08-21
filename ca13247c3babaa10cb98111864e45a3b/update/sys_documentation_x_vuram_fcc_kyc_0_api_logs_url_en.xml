@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="url" label="URL" language="en" table="x_vuram_fcc_kyc_0_api_logs">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>url</element>
+            <help/>
+            <hint/>
+            <label>URL</label>
+            <language>en</language>
+            <name>x_vuram_fcc_kyc_0_api_logs</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-21 10:58:56</sys_created_on>
+            <sys_id>ff1a5df03b67ea10cb98111864e45a53</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>URL</sys_name>
+            <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+            <sys_update_name>sys_documentation_x_vuram_fcc_kyc_0_api_logs_url_en</sys_update_name>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-21 10:58:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
