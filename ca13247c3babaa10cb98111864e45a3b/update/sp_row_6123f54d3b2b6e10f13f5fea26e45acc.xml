@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row">
+    <sp_row action="INSERT_OR_UPDATE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_column/>
+        <sp_container display_value="testing home kyc - Container 1">8823b54d3b2b6e10f13f5fea26e45ae2</sp_container>
+        <sys_class_name>sp_row</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-22 07:26:45</sys_created_on>
+        <sys_id>6123f54d3b2b6e10f13f5fea26e45acc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name>sp_row_6123f54d3b2b6e10f13f5fea26e45acc</sys_update_name>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-22 07:26:45</sys_updated_on>
+    </sp_row>
+</record_update>
