@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-08-25 12:38:53</sys_created_on>
+        <sys_id>fe575eca3b2f6a50cb98111864e45a22</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ScriptableRESTResponse.getBody</sys_name>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name>sys_scope_privilege_fe575eca3b2f6a50cb98111864e45a22</sys_update_name>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-25 12:38:53</sys_updated_on>
+        <target_name>ScriptableRESTResponse.getBody</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+</record_update>

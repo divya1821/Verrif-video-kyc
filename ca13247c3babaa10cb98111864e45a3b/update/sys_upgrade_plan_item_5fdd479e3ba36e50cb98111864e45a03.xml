@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_upgrade_plan_item">
+    <sys_upgrade_plan_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_parameters/>
+        <auto_generated>false</auto_generated>
+        <customization_version/>
+        <id>81ac5fe1c7442110408bc8d6f2c260d1</id>
+        <last_published/>
+        <last_refreshed/>
+        <name>Creator Studio</name>
+        <notes/>
+        <scope>sn_creatorstudio</scope>
+        <source/>
+        <state/>
+        <status_message/>
+        <sys_class_name>sys_upgrade_plan_item</sys_class_name>
+        <sys_created_by>vikram.goyal</sys_created_by>
+        <sys_created_on>2025-08-26 11:15:31</sys_created_on>
+        <sys_id>5fdd479e3ba36e50cb98111864e45a03</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Creator Studio</sys_name>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name>sys_upgrade_plan_item_5fdd479e3ba36e50cb98111864e45a03</sys_update_name>
+        <sys_updated_by>vikram.goyal</sys_updated_by>
+        <sys_updated_on>2025-08-26 11:15:31</sys_updated_on>
+        <type>application</type>
+        <upgrade_plan/>
+        <version>27.2.3</version>
+    </sys_upgrade_plan_item>
+</record_update>
