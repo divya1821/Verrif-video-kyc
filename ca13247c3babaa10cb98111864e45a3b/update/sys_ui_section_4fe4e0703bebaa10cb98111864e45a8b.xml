@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="4fe4e0703bebaa10cb98111864e45a8b" sys_domain="global" table="x_vuram_fcc_kyc_0_api_logs" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-28 12:06:39</sys_created_on>
+            <sys_id>4ccca1433b6b6290f13f5fea26e45a1e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_vuram_fcc_kyc_0_api_logs" sys_domain="global" view="Default view">4fe4e0703bebaa10cb98111864e45a8b</sys_ui_section>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-28 12:06:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>url</element>
+            <position>1</position>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-28 12:06:39</sys_created_on>
+            <sys_id>88cca1433b6b6290f13f5fea26e45a1f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_vuram_fcc_kyc_0_api_logs" sys_domain="global" view="Default view">4fe4e0703bebaa10cb98111864e45a8b</sys_ui_section>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-28 12:06:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_created_by</element>
+            <position>2</position>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-28 12:06:39</sys_created_on>
+            <sys_id>80cca1433b6b6290f13f5fea26e45a20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_vuram_fcc_kyc_0_api_logs" sys_domain="global" view="Default view">4fe4e0703bebaa10cb98111864e45a8b</sys_ui_section>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-28 12:06:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>response_body</element>
+            <position>3</position>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-28 12:06:39</sys_created_on>
+            <sys_id>88cca1433b6b6290f13f5fea26e45a20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_vuram_fcc_kyc_0_api_logs" sys_domain="global" view="Default view">4fe4e0703bebaa10cb98111864e45a8b</sys_ui_section>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-28 12:06:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_vuram_fcc_kyc_0_api_logs</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>varunapriyan.k</sys_created_by>
+            <sys_created_on>2025-08-21 07:06:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4fe4e0703bebaa10cb98111864e45a8b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_vuram_fcc_kyc_0_api_logs</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+            <sys_update_name>sys_ui_section_4fe4e0703bebaa10cb98111864e45a8b</sys_update_name>
+            <sys_updated_by>varunapriyan.k</sys_updated_by>
+            <sys_updated_on>2025-08-21 07:06:31</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
