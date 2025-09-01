@@ -1,0 +1,2573 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>fcc_kyc_session</internal_name>
+        <label_cache>[{"name":"{{action.sys_id}}","label":"action➛sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.unique_number}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6066acfe-42c5-47f3-9827-056aeb80053a"}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].sn_auth_token}}","label":"step➛REST step➛Credential Value","type":"step","ref":"","reference_display":"","base_type":"password2","parent_table_name":"","column_name":"","choices":null,"attributes":{"isLocal":"true"}},{"name":"{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[e8390461-8c44-4683-95dc-6eec3fb9e72b].__step_status__}}","label":"step➛Script step➛Step Status","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <master_snapshot>7d20aaf83b67ea10f13f5fea26e45a13</master_snapshot>
+        <master_snapshot_digest/>
+        <name>FCC KYC Session</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>draft</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 11:33:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1212a1b83ba7ea10cb98111864e45a64</sys_id>
+        <sys_mod_count>105</sys_mod_count>
+        <sys_name>FCC KYC Session</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_1212a1b83ba7ea10cb98111864e45a64</sys_update_name>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:32:45</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>1212a1b83ba7ea10cb98111864e45a64</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>05eb29f43b2bea10cb98111864e45a1f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">3cebe5f43b2bea10cb98111864e45ae1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>1212a1b83ba7ea10cb98111864e45a64</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:13</sys_created_on>
+        <sys_id>8bf139783b6bea10cb98111864e45a71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:13</sys_updated_on>
+        <value>output_details</value>
+        <variable display_value="output_details">cff139783b6bea10cb98111864e45a49</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>1212a1b83ba7ea10cb98111864e45a64</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-08-31 15:25:05</sys_created_on>
+        <sys_id>8cf6f1c43bb36210cb98111864e45aa8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 15:25:05</sys_updated_on>
+        <value>session_id</value>
+        <variable display_value="session_id">1f0961403b336210cb98111864e45a8d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>1212a1b83ba7ea10cb98111864e45a64</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>c5eb29f43b2bea10cb98111864e45a1f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 14:24:25</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"1cf572eb-c590-4a34-a138-40c1e56409e2\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">f8ebe5f43b2bea10cb98111864e45ab6</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64^id=1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=1212a1b83ba7ea10cb98111864e45a64^sys_idNOT IN3af139783b6bea10cb98111864e45a0e,64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</action>
+        <cid>e8390461-8c44-4683-95dc-6eec3fb9e72b</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:11</sys_created_on>
+        <sys_id>3af139783b6bea10cb98111864e45a0e</sys_id>
+        <sys_mod_count>37</sys_mod_count>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 16:00:56</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>3af139783b6bea10cb98111864e45a0e</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>0bf139783b6bea10cb98111864e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>3af139783b6bea10cb98111864e45a0e</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>cbf139783b6bea10cb98111864e45a38</sys_id>
+        <sys_mod_count>35</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 16:00:56</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var session_details = JSON.parse(inputs.parameter);&#13;
+    outputs.output_details = session_details;&#13;
+    outputs.session_id = session_details.verification.id;&#13;
+    var gr = new GlideRecord('x_vuram_fcc_kyc_0_api_logs');&#13;
+    if (gr.get(inputs.sys_parm)) { &#13;
+        gr.response_body=inputs.parameter; &#13;
+        gr.session_id=session_details.verification.id;&#13;
+        gr.url = session_details.verification.url;  &#13;
+        gr.update();&#13;
+    } else {&#13;
+        gs.error('No record found with sys_id: ' + inputs.sys_parm);&#13;
+    }&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>3af139783b6bea10cb98111864e45a0e</id>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>c3f139783b6bea10cb98111864e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>parameter</field>
+        <id>3af139783b6bea10cb98111864e45a0e</id>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>4ff139783b6bea10cb98111864e45a45</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3af139783b6bea10cb98111864e45a0e</table>
+        <value>{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].response_body}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>parameter1</field>
+        <id>3af139783b6bea10cb98111864e45a0e</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 05:29:02</sys_created_on>
+        <sys_id>92f4f48a3b6fa650f13f5fea26e45a97</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:37</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3af139783b6bea10cb98111864e45a0e</table>
+        <value>{{action.record_sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>3af139783b6bea10cb98111864e45a0e</id>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>87f139783b6bea10cb98111864e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sys_parm</field>
+        <id>3af139783b6bea10cb98111864e45a0e</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 10:27:18</sys_created_on>
+        <sys_id>2339b5863b6be650f13f5fea26e45a6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:27:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_3af139783b6bea10cb98111864e45a0e</table>
+        <value>{{action.record_sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=3af139783b6bea10cb98111864e45a0e^sys_idNOT INdb39b5863b6be650f13f5fea26e45a27,f2f139783b6bea10cb98111864e45a2d"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sys_parm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">3af139783b6bea10cb98111864e45a0e</model>
+        <model_id>3af139783b6bea10cb98111864e45a0e</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_3af139783b6bea10cb98111864e45a0e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 10:27:18</sys_created_on>
+        <sys_id>db39b5863b6be650f13f5fea26e45a27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:27:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>parameter</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">3af139783b6bea10cb98111864e45a0e</model>
+        <model_id>3af139783b6bea10cb98111864e45a0e</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_3af139783b6bea10cb98111864e45a0e</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:11</sys_created_on>
+        <sys_id>f2f139783b6bea10cb98111864e45a2d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3af139783b6bea10cb98111864e45a0e"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</action>
+        <cid>c6e1d80c-b849-43c6-be20-a8abae9e596c</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>REST step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="REST">07a762fb47222200b4fad7527c9a7129</step_type>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:33</sys_created_on>
+        <sys_id>64ebe5f43b2bea10cb98111864e45a56</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:11</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>30ebe5f43b2bea10cb98111864e45ab1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value/>
+        <variable display_value="Connection Timeout">7a59009bc7522010820469467ec260c0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>30</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>34ebe5f43b2bea10cb98111864e45ab0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:11</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"X-AUTH-CLIENT","value":"1379147f-c50d-4959-b908-90b123b3c10e"},{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"Content-Type","value":"application/json"}]}</value>
+        <variable display_value="Headers">371837f1c71003007b237f48cb9763b0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>38ebe5f43b2bea10cb98111864e45aaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Query Params">58715a1c53f22010d3a8ddeeff7b1248</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>70ebe5f43b2bea10cb98111864e45ab0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>/v1/sessions/</value>
+        <variable display_value="Resource Path">3d090af03b23320057a4a2e334efc455</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>74ebe5f43b2bea10cb98111864e45aaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>ef751ff07301330025d71afe2ff6a7f9</value>
+        <variable display_value="Retry Policy">37be397587c03300a8cc7d5e27cb0ba2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>7cebe5f43b2bea10cb98111864e45aae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Headers">15288f755bd24110ab933520b881c713</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>12</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>7cebe5f43b2bea10cb98111864e45ab0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f11ebf865f101300a09a2abd7f466652</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>15</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>b8ebe5f43b2bea10cb98111864e45ab0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>https://stationapi.veriff.com</value>
+        <variable display_value="Base URL">a67a8ef03b23320057a4a2e334efc472</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>bcebe5f43b2bea10cb98111864e45aaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>873a29b03b2bea10cb98111864e45ad7</value>
+        <variable display_value="Connection Alias">262882f03b23320057a4a2e334efc4f0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>13</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>f4ebe5f43b2bea10cb98111864e45ab0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>18409d8007482000dada43c0d1021e8f</value>
+        <variable display_value="Capabilities">c30a451d2f201300a09a839fb18c95b4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>f8ebe5f43b2bea10cb98111864e45aaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <value>post</value>
+        <variable display_value="HTTP Method">e85b7ebf47222200b4fad7527c9a71e3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>64ebe5f43b2bea10cb98111864e45a56</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:11</sys_created_on>
+        <sys_id>faf139783b6bea10cb98111864e45a09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:11</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[]}</value>
+        <variable display_value="Query Parameters">4328e2fb47222200b4fad7527c9a7164</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_64ebe5f43b2bea10cb98111864e45a56^id=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129^id=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=64ebe5f43b2bea10cb98111864e45a56^sys_idNOT IN30ebe5f43b2bea10cb98111864e45a71"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,isLocal=true,uiType=password2,uiTypeLabel=Password (2 Way Encrypted),uiUniqueId=6a584a1e-c5aa-4af0-85a5-a4b6189c3692</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sn_auth_token</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">password2</internal_type>
+        <label>Credential Value</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="REST step">64ebe5f43b2bea10cb98111864e45a56</model>
+        <model_id>64ebe5f43b2bea10cb98111864e45a56</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_64ebe5f43b2bea10cb98111864e45a56</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:33</sys_created_on>
+        <sys_id>30ebe5f43b2bea10cb98111864e45a71</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=64ebe5f43b2bea10cb98111864e45a56"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sn_auth_token</element>
+        <help/>
+        <hint/>
+        <label>Credential Value</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_64ebe5f43b2bea10cb98111864e45a56</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:33</sys_created_on>
+        <sys_id>38ebe5f43b2bea10cb98111864e45a7a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=1212a1b83ba7ea10cb98111864e45a64^sys_idNOT INa616fd4e3b2be650f13f5fea26e45a20"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=9428b637-2a92-41b3-889e-8cc2ae897977</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>record_sys_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>record_sys_id</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</model>
+        <model_id>1212a1b83ba7ea10cb98111864e45a64</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_1212a1b83ba7ea10cb98111864e45a64</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>divya.suresh</sys_created_by>
+        <sys_created_on>2025-08-25 10:13:35</sys_created_on>
+        <sys_id>a616fd4e3b2be650f13f5fea26e45a20</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a616fd4e3b2be650f13f5fea26e45a20"/>
+    <sys_hub_action_output action="delete_multiple" query="model=1212a1b83ba7ea10cb98111864e45a64^sys_idNOT IN1f0961403b336210cb98111864e45a8d,3cebe5f43b2bea10cb98111864e45ae1,cff139783b6bea10cb98111864e45a49,f8ebe5f43b2bea10cb98111864e45ab6"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=ecf4b583-2a71-4925-8c4a-b7a63ba709ef</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>session_id</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>session_id</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</model>
+        <model_id>1212a1b83ba7ea10cb98111864e45a64</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-08-31 14:24:25</sys_created_on>
+        <sys_id>1f0961403b336210cb98111864e45a8d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 15:25:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1f0961403b336210cb98111864e45a8d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1f0961403b336210cb98111864e45a8d^sys_idNOT IN88f6f1c43bb36210cb98111864e45aa7"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>session_id</input_name>
+        <instance>1f0961403b336210cb98111864e45a8d</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"session_id":{"scriptActive":false,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/"}}</script>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-08-31 15:25:05</sys_created_on>
+        <sys_id>88f6f1c43bb36210cb98111864e45aa7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 15:25:05</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=4b74b70d-4398-4cf6-842e-dff6970d1efb,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</model>
+        <model_id>1212a1b83ba7ea10cb98111864e45a64</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>3cebe5f43b2bea10cb98111864e45ae1</sys_id>
+        <sys_mod_count>119</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:32:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3cebe5f43b2bea10cb98111864e45ae1"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3cebe5f43b2bea10cb98111864e45ae1"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=b747238f-3fc8-408b-92e9-850c33fa775f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>output_details</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>output_details</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</model>
+        <model_id>1212a1b83ba7ea10cb98111864e45a64</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>cff139783b6bea10cb98111864e45a49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cff139783b6bea10cb98111864e45a49"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cff139783b6bea10cb98111864e45a49"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=8d9c6add-6261-4be3-bc0a-3426fb8e14d2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</model>
+        <model_id>1212a1b83ba7ea10cb98111864e45a64</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>f8ebe5f43b2bea10cb98111864e45ab6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f8ebe5f43b2bea10cb98111864e45ab6"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f8ebe5f43b2bea10cb98111864e45ab6"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=1212a1b83ba7ea10cb98111864e45a64^sys_idNOT IN4deb29f43b2bea10cb98111864e45a20"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</action_type_id>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>4deb29f43b2bea10cb98111864e45a20</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=4deb29f43b2bea10cb98111864e45a20"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>record_sys_id</element>
+        <help/>
+        <hint/>
+        <label>record_sys_id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_1212a1b83ba7ea10cb98111864e45a64</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>divya.suresh</sys_created_by>
+        <sys_created_on>2025-08-25 10:13:35</sys_created_on>
+        <sys_id>a616fd4e3b2be650f13f5fea26e45a33</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>output_details</element>
+        <help/>
+        <hint/>
+        <label>output_details</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:43:12</sys_created_on>
+        <sys_id>0ff139783b6bea10cb98111864e45a4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:43:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>3cebe5f43b2bea10cb98111864e45ae0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>anitha.p</sys_created_by>
+        <sys_created_on>2025-08-21 12:16:34</sys_created_on>
+        <sys_id>74ebe5f43b2bea10cb98111864e45ae8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>anitha.p</sys_updated_by>
+        <sys_updated_on>2025-08-21 12:16:34</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>session_id</element>
+        <help/>
+        <hint/>
+        <label>session_id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-08-31 14:24:25</sys_created_on>
+        <sys_id>9f0961403b336210cb98111864e45ab9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-08-31 14:24:25</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_1212a1b83ba7ea10cb98111864e45a64"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=1212a1b83ba7ea10cb98111864e45a64^sys_idNOT IN4b20eaf83b67ea10f13f5fea26e45a8b"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</action_id>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"4b20eaf83b67ea10f13f5fea26e45a8b","name":"plan","plan_signature":null}}</plan>
+        <snapshot>fbf044d43b3ba210cb98111864e45ac3</snapshot>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4b20eaf83b67ea10f13f5fea26e45a8b</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:17</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>fcc_kyc_session</internal_name>
+        <label_cache>[{"name":"{{action.sys_id}}","label":"action➛sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.unique_number}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6066acfe-42c5-47f3-9827-056aeb80053a"}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].sn_auth_token}}","label":"step➛REST step➛Credential Value","type":"step","ref":"","reference_display":"","base_type":"password2","parent_table_name":"","column_name":"","choices":null,"attributes":{"isLocal":"true"}},{"name":"{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}}]</label_cache>
+        <master>true</master>
+        <name>FCC KYC Session</name>
+        <natlang/>
+        <outputs/>
+        <parent_action display_value="FCC KYC Session">1212a1b83ba7ea10cb98111864e45a64</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7d20aaf83b67ea10f13f5fea26e45a13</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:39</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>7d20aaf83b67ea10f13f5fea26e45a13</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>2e20aaf83b67ea10f13f5fea26e45ace</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:57</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">aa20aaf83b67ea10f13f5fea26e45ac3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>7d20aaf83b67ea10f13f5fea26e45a13</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>6a20aaf83b67ea10f13f5fea26e45ace</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:57</sys_updated_on>
+        <value>output_details</value>
+        <variable display_value="output_details">9620aaf83b67ea10f13f5fea26e45aa6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>7d20aaf83b67ea10f13f5fea26e45a13</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-01 01:28:16</sys_created_on>
+        <sys_id>77f044d43b3ba210cb98111864e45ac1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:16</sys_updated_on>
+        <value>session_id</value>
+        <variable display_value="session_id">a3f044d43b3ba210cb98111864e45aaa</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>7d20aaf83b67ea10f13f5fea26e45a13</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>ee20aaf83b67ea10f13f5fea26e45ace</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:16</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"1cf572eb-c590-4a34-a138-40c1e56409e2\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Action Status">5e20aaf83b67ea10f13f5fea26e45aa0</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13^id=7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=7d20aaf83b67ea10f13f5fea26e45a13^sys_idNOT IN7120aaf83b67ea10f13f5fea26e45a1c,9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</action>
+        <cid>c6e1d80c-b849-43c6-be20-a8abae9e596c</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>REST step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="REST">07a762fb47222200b4fad7527c9a7129</step_type>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:54</sys_created_on>
+        <sys_id>7120aaf83b67ea10f13f5fea26e45a1c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>1220aaf83b67ea10f13f5fea26e45a56</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value/>
+        <variable display_value="Connection Timeout">7a59009bc7522010820469467ec260c0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>13</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>1620aaf83b67ea10f13f5fea26e45a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>18409d8007482000dada43c0d1021e8f</value>
+        <variable display_value="Capabilities">c30a451d2f201300a09a839fb18c95b4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>1a20aaf83b67ea10f13f5fea26e45a54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>post</value>
+        <variable display_value="HTTP Method">e85b7ebf47222200b4fad7527c9a71e3</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>30</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5220aaf83b67ea10f13f5fea26e45a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"X-AUTH-CLIENT","value":"1379147f-c50d-4959-b908-90b123b3c10e"},{"attributes":{"mandatory":false,"omit_if_empty":false},"name":"Content-Type","value":"application/json"}]}</value>
+        <variable display_value="Headers">371837f1c71003007b237f48cb9763b0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5620aaf83b67ea10f13f5fea26e45a54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Query Params">58715a1c53f22010d3a8ddeeff7b1248</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>25</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5e20aaf83b67ea10f13f5fea26e45a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>{"type":"ADV_NV","value":[]}</value>
+        <variable display_value="Query Parameters">4328e2fb47222200b4fad7527c9a7164</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9220aaf83b67ea10f13f5fea26e45a54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>ef751ff07301330025d71afe2ff6a7f9</value>
+        <variable display_value="Retry Policy">37be397587c03300a8cc7d5e27cb0ba2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9a20aaf83b67ea10f13f5fea26e45a53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Honor Duplicate Headers">15288f755bd24110ab933520b881c713</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>12</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9a20aaf83b67ea10f13f5fea26e45a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f11ebf865f101300a09a2abd7f466652</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9e20aaf83b67ea10f13f5fea26e45a54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>/v1/sessions/</value>
+        <variable display_value="Resource Path">3d090af03b23320057a4a2e334efc455</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>15</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>d620aaf83b67ea10f13f5fea26e45a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>https://stationapi.veriff.com</value>
+        <variable display_value="Base URL">a67a8ef03b23320057a4a2e334efc472</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>7120aaf83b67ea10f13f5fea26e45a1c</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>da20aaf83b67ea10f13f5fea26e45a54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>873a29b03b2bea10cb98111864e45ad7</value>
+        <variable display_value="Connection Alias">262882f03b23320057a4a2e334efc4f0</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_7120aaf83b67ea10f13f5fea26e45a1c^id=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129^id=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=7120aaf83b67ea10f13f5fea26e45a1c^sys_idNOT INce20aaf83b67ea10f13f5fea26e45a26"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,isLocal=true,uiType=password2,uiTypeLabel=Password (2 Way Encrypted),uiUniqueId=6a584a1e-c5aa-4af0-85a5-a4b6189c3692</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sn_auth_token</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">password2</internal_type>
+        <label>Credential Value</label>
+        <mandatory>false</mandatory>
+        <max_length>255</max_length>
+        <model display_value="REST step">7120aaf83b67ea10f13f5fea26e45a1c</model>
+        <model_id>7120aaf83b67ea10f13f5fea26e45a1c</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_7120aaf83b67ea10f13f5fea26e45a1c</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:55</sys_created_on>
+        <sys_id>ce20aaf83b67ea10f13f5fea26e45a26</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=7120aaf83b67ea10f13f5fea26e45a1c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sn_auth_token</element>
+        <help/>
+        <hint/>
+        <label>Credential Value</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_7120aaf83b67ea10f13f5fea26e45a1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:55</sys_created_on>
+        <sys_id>0220aaf83b67ea10f13f5fea26e45a2c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:55</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</action>
+        <cid>e8390461-8c44-4683-95dc-6eec3fb9e72b</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>2</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9620aaf83b67ea10f13f5fea26e45a5b</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:15</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>9620aaf83b67ea10f13f5fea26e45a5b</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5620aaf83b67ea10f13f5fea26e45a9d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:15</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var session_details = JSON.parse(inputs.parameter);&#13;
+    outputs.output_details = session_details;&#13;
+    outputs.session_id = session_details.verification.id;&#13;
+    var gr = new GlideRecord('x_vuram_fcc_kyc_0_api_logs');&#13;
+    if (gr.get(inputs.sys_parm)) { &#13;
+        gr.response_body=inputs.parameter; &#13;
+        gr.session_id=session_details.verification.id;&#13;
+        gr.url = session_details.verification.url;  &#13;
+        gr.update();&#13;
+    } else {&#13;
+        gs.error('No record found with sys_id: ' + inputs.sys_parm);&#13;
+    }&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>9620aaf83b67ea10f13f5fea26e45a5b</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>da20aaf83b67ea10f13f5fea26e45a90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>9620aaf83b67ea10f13f5fea26e45a5b</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9620aaf83b67ea10f13f5fea26e45a90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>parameter</field>
+        <id>9620aaf83b67ea10f13f5fea26e45a5b</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>1220aaf83b67ea10f13f5fea26e45a9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_9620aaf83b67ea10f13f5fea26e45a5b</table>
+        <value>{{step[c6e1d80c-b849-43c6-be20-a8abae9e596c].response_body}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>parameter1</field>
+        <id>9620aaf83b67ea10f13f5fea26e45a5b</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 05:29:55</sys_created_on>
+        <sys_id>1b25f0ca3b6fa650f13f5fea26e45a32</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:41</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_9620aaf83b67ea10f13f5fea26e45a5b</table>
+        <value>{{action.record_sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>9620aaf83b67ea10f13f5fea26e45a5b</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5a20aaf83b67ea10f13f5fea26e45a90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sys_parm</field>
+        <id>9620aaf83b67ea10f13f5fea26e45a5b</id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 10:28:18</sys_created_on>
+        <sys_id>4e7975c63b6be650f13f5fea26e45ae9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:28:18</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_9620aaf83b67ea10f13f5fea26e45a5b</table>
+        <value>{{action.record_sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=9620aaf83b67ea10f13f5fea26e45a5b^sys_idNOT IN3d7975c63b6be650f13f5fea26e45a1a,5e20aaf83b67ea10f13f5fea26e45a84"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sys_parm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sys_parm</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">9620aaf83b67ea10f13f5fea26e45a5b</model>
+        <model_id>9620aaf83b67ea10f13f5fea26e45a5b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_9620aaf83b67ea10f13f5fea26e45a5b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-25 10:28:17</sys_created_on>
+        <sys_id>3d7975c63b6be650f13f5fea26e45a1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:28:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>parameter</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>parameter</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">9620aaf83b67ea10f13f5fea26e45a5b</model>
+        <model_id>9620aaf83b67ea10f13f5fea26e45a5b</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_9620aaf83b67ea10f13f5fea26e45a5b</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5e20aaf83b67ea10f13f5fea26e45a84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9620aaf83b67ea10f13f5fea26e45a5b"/>
+    <sys_hub_action_input action="delete_multiple" query="model=7d20aaf83b67ea10f13f5fea26e45a13^sys_idNOT INb716718e3b2be650f13f5fea26e45a27"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=9428b637-2a92-41b3-889e-8cc2ae897977</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>record_sys_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>record_sys_id</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</model>
+        <model_id>7d20aaf83b67ea10f13f5fea26e45a13</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>divya.suresh</sys_created_by>
+        <sys_created_on>2025-08-25 10:13:40</sys_created_on>
+        <sys_id>b716718e3b2be650f13f5fea26e45a27</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b716718e3b2be650f13f5fea26e45a27"/>
+    <sys_hub_action_output action="delete_multiple" query="model=7d20aaf83b67ea10f13f5fea26e45a13^sys_idNOT IN5e20aaf83b67ea10f13f5fea26e45aa0,9620aaf83b67ea10f13f5fea26e45aa6,a3f044d43b3ba210cb98111864e45aaa,aa20aaf83b67ea10f13f5fea26e45ac3"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=8d9c6add-6261-4be3-bc0a-3426fb8e14d2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</model>
+        <model_id>7d20aaf83b67ea10f13f5fea26e45a13</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>5e20aaf83b67ea10f13f5fea26e45aa0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5e20aaf83b67ea10f13f5fea26e45aa0"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5e20aaf83b67ea10f13f5fea26e45aa0"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=b747238f-3fc8-408b-92e9-850c33fa775f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>output_details</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>output_details</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</model>
+        <model_id>7d20aaf83b67ea10f13f5fea26e45a13</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9620aaf83b67ea10f13f5fea26e45aa6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9620aaf83b67ea10f13f5fea26e45aa6"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9620aaf83b67ea10f13f5fea26e45aa6"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=ecf4b583-2a71-4925-8c4a-b7a63ba709ef</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>session_id</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>session_id</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</model>
+        <model_id>7d20aaf83b67ea10f13f5fea26e45a13</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-01 01:28:15</sys_created_on>
+        <sys_id>a3f044d43b3ba210cb98111864e45aaa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a3f044d43b3ba210cb98111864e45aaa"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a3f044d43b3ba210cb98111864e45aaa^sys_idNOT IN23f044d43b3ba210cb98111864e45ac0"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>session_id</input_name>
+        <instance>a3f044d43b3ba210cb98111864e45aaa</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"session_id":{"scriptActive":false,"script":"/*\n**Access Flow/Action data using the fd_data object. Script must return a value. \n**Order number is offset by +1 in Error Handling Section.\n**Available options display upon pressing \".\" after fd_data\n**example: var shortDesc \u003d fd_data.trigger.current.short_description;\n**return shortDesc;\n*/"}}</script>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-01 01:28:16</sys_created_on>
+        <sys_id>23f044d43b3ba210cb98111864e45ac0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:16</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=4b74b70d-4398-4cf6-842e-dff6970d1efb,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</model>
+        <model_id>7d20aaf83b67ea10f13f5fea26e45a13</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>aa20aaf83b67ea10f13f5fea26e45ac3</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aa20aaf83b67ea10f13f5fea26e45ac3"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=aa20aaf83b67ea10f13f5fea26e45ac3"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=7d20aaf83b67ea10f13f5fea26e45a13^sys_idNOT INea20eaf83b67ea10f13f5fea26e45a0e"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="FCC KYC Session">7d20aaf83b67ea10f13f5fea26e45a13</action_type_id>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>ea20eaf83b67ea10f13f5fea26e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:57</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=ea20eaf83b67ea10f13f5fea26e45a0e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>record_sys_id</element>
+        <help/>
+        <hint/>
+        <label>record_sys_id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>divya.suresh</sys_created_by>
+        <sys_created_on>2025-08-25 10:13:40</sys_created_on>
+        <sys_id>b716718e3b2be650f13f5fea26e45a2b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>divya.suresh</sys_updated_by>
+        <sys_updated_on>2025-08-25 10:13:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:56</sys_created_on>
+        <sys_id>9620aaf83b67ea10f13f5fea26e45aa5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>a220aaf83b67ea10f13f5fea26e45ac9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:57</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>session_id</element>
+        <help/>
+        <hint/>
+        <label>session_id</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-01 01:28:16</sys_created_on>
+        <sys_id>a3f044d43b3ba210cb98111864e45abb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-01 01:28:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>output_details</element>
+        <help/>
+        <hint/>
+        <label>output_details</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>jaiganesh.vetriselvan</sys_created_by>
+        <sys_created_on>2025-08-21 16:04:57</sys_created_on>
+        <sys_id>aa20aaf83b67ea10f13f5fea26e45ac2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>jaiganesh.vetriselvan</sys_updated_by>
+        <sys_updated_on>2025-08-21 16:04:57</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_7d20aaf83b67ea10f13f5fea26e45a13"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>1212a1b83ba7ea10cb98111864e45a64</sys_id>
+        <latest_snapshot>7d20aaf83b67ea10f13f5fea26e45a13</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch5-06-11-2025_06-25-2025_1836.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>
