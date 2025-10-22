@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>webhooks</internal_name>
+        <label_cache/>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Webhooks</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>draft</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-10-16 16:51:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bfc383363becf690f13f5fea26e45a4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Webhooks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_bfc383363becf690f13f5fea26e45a4d</sys_update_name>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-10-16 16:51:20</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_action_input action="delete_multiple" query="model=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_action_output action="delete_multiple" query="model=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_bfc383363becf690f13f5fea26e45a4d"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=bfc383363becf690f13f5fea26e45a4d"/>
+</record_update>
