@@ -1323,7 +1323,22 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_bc9bd2f23b203e90cb98111864e45a06"/>
-    <sys_hub_action_plan action="delete_multiple" query="action_id=bc9bd2f23b203e90cb98111864e45a06"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=bc9bd2f23b203e90cb98111864e45a06^sys_idNOT IN05abd6f23b203e90cb98111864e45aa9"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="VKYC Upload Selfie Image">bc9bd2f23b203e90cb98111864e45a06</action_id>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"05abd6f23b203e90cb98111864e45aa9","name":"plan","plan_signature":null}}</plan>
+        <snapshot>38abd6f23b203e90cb98111864e45a54</snapshot>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-10-16 13:55:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>05abd6f23b203e90cb98111864e45aa9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-10-16 13:55:49</sys_updated_on>
+    </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>

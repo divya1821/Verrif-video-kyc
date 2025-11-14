@@ -40,9 +40,9 @@ VideoKYCTrigger.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
         <sys_id>03bf66303b672e10cb98111864e45a5a</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name>VideoKYCTrigger</sys_name>
-        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy>read</sys_policy>
-        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name>sys_script_include_03bf66303b672e10cb98111864e45a5a</sys_update_name>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-08-21 17:36:42</sys_updated_on>

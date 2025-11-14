@@ -16,7 +16,7 @@
         <flow_priority/>
         <ih_action>true</ih_action>
         <internal_name>vkyc_session_decision</internal_name>
-        <label_cache>[{"name":"{{action.session_id}}","label":"action➛session_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"bc843cc8-e38c-478e-b494-1e782258182c"}},{"name":"{{action.shared_secret}}","label":"action➛shared_secret","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"88bc22a0-a599-40c1-ac62-09f0233fc80e"}},{"name":"{{action.hashkey}}","label":"action➛hashKey","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","label":"step➛Get Session Decision Key➛hmackey","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8a9bd300-aba6-4366-adad-d4de6ee3f942"}},{"name":"{{step[cc83746e-9f88-4c20-9f1d-911c9a71c932].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].attempt_id}}","label":"step➛Get Session Decision➛attempt_id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"cd0b9f56-3414-4d00-b152-4e9059f7a1e5"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_status}}","label":"step➛Get Session Decision➛session_status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e2595c4a-5726-4e31-b962-233c8541ef2e"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].output_details}}","label":"step➛Get Session Decision➛output_details","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"45517cc8-88a0-4819-80ae-d490bcc64d80"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_reason}}","label":"step➛Get Session Decision➛session_reason","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6c378ac2-f928-4069-8412-756eb7403684"}}]</label_cache>
+        <label_cache>[{"name":"{{action.session_id}}","label":"action➛session_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"bc843cc8-e38c-478e-b494-1e782258182c"}},{"name":"{{action.shared_secret}}","label":"action➛shared_secret","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"88bc22a0-a599-40c1-ac62-09f0233fc80e"}},{"name":"{{action.hashkey}}","label":"action➛hashKey","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","label":"step➛Get Session Decision Key➛hmackey","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8a9bd300-aba6-4366-adad-d4de6ee3f942"}},{"name":"{{step[cc83746e-9f88-4c20-9f1d-911c9a71c932].response_body}}","label":"step➛GET Session Decision➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].attempt_id}}","label":"step➛Update Record➛attempt_id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"cd0b9f56-3414-4d00-b152-4e9059f7a1e5"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_status}}","label":"step➛Update Record➛session_status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e2595c4a-5726-4e31-b962-233c8541ef2e"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].output_details}}","label":"step➛Update Record➛output_details","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"45517cc8-88a0-4819-80ae-d490bcc64d80"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_reason}}","label":"step➛Update Record➛session_reason","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6c378ac2-f928-4069-8412-756eb7403684"}},{"name":"{{step[8b93841e-8136-4cec-9530-b9bafd981500].credential_value}}","label":"step➛Get Connection Info step➛Credential Value","type":"step","ref":"","reference_display":"","base_type":"password2","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
         <master_snapshot>c46be5183b7fe210cb98111864e45a3c</master_snapshot>
         <master_snapshot_digest/>
         <name>VKYC Session Decision</name>
@@ -31,15 +31,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8185f8103b73e210cb98111864e45a2f</sys_id>
-        <sys_mod_count>74</sys_mod_count>
+        <sys_mod_count>80</sys_mod_count>
         <sys_name>VKYC Session Decision</sys_name>
         <sys_overrides/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_8185f8103b73e210cb98111864e45a2f</sys_update_name>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:27</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:37</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -158,7 +158,48 @@
         <table>var__m_sys_hub_action_output_8185f8103b73e210cb98111864e45a2f</table>
         <value/>
     </sys_element_mapping>
-    <sys_hub_step_instance action="delete_multiple" query="action=8185f8103b73e210cb98111864e45a2f^sys_idNOT IN3f67f8943b73e210cb98111864e45a74,65de692c3b7ba610cb98111864e45a2b,cfa031583bbfe210cb98111864e45a31"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=8185f8103b73e210cb98111864e45a2f^sys_idNOT IN2ffcd9333b336a90f13f5fea26e45a06,3f67f8943b73e210cb98111864e45a74,65de692c3b7ba610cb98111864e45a2b,cfa031583bbfe210cb98111864e45a31"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="VKYC Session Decision">8185f8103b73e210cb98111864e45a2f</action>
+        <cid>8b93841e-8136-4cec-9530-b9bafd981500</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Get Connection Info step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Get Connection Info">95eeb235e7011010493520c343f6a983</step_type>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-12 05:08:56</sys_created_on>
+        <sys_id>2ffcd9333b336a90f13f5fea26e45a06</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-12 05:08:56</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=2ffcd9333b336a90f13f5fea26e45a06"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>2ffcd9333b336a90f13f5fea26e45a06</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-12 05:08:56</sys_created_on>
+        <sys_id>23fcd9333b336a90f13f5fea26e45a10</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-12 05:08:56</sys_updated_on>
+        <value>873a29b03b2bea10cb98111864e45ad7</value>
+        <variable display_value="Connection Alias">7f64d24be7011010493520c343f6a999</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_95eeb235e7011010493520c343f6a983^id=2ffcd9333b336a90f13f5fea26e45a06"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=2ffcd9333b336a90f13f5fea26e45a06"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=2ffcd9333b336a90f13f5fea26e45a06"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=2ffcd9333b336a90f13f5fea26e45a06"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2ffcd9333b336a90f13f5fea26e45a06"/>
     <sys_hub_step_instance action="INSERT_OR_UPDATE">
         <action display_value="VKYC Session Decision">8185f8103b73e210cb98111864e45a2f</action>
         <cid>0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8</cid>
@@ -169,17 +210,17 @@
         <icon/>
         <inputs/>
         <label>Get Session Decision Key</label>
-        <order>1</order>
+        <order>2</order>
         <outputs/>
         <section/>
         <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 05:26:07</sys_created_on>
         <sys_id>3f67f8943b73e210cb98111864e45a74</sys_id>
-        <sys_mod_count>26</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-01 08:14:42</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:08:56</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=3f67f8943b73e210cb98111864e45a74"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -351,7 +392,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 05:26:07</sys_updated_on>
@@ -435,7 +476,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 07:29:03</sys_updated_on>
@@ -466,9 +507,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>e09395983bb7e210cb98111864e45a5e</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 07:29:03</sys_updated_on>
@@ -484,18 +525,18 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <extended_outputs/>
         <icon/>
         <inputs/>
-        <label>Get Session Decision</label>
-        <order>3</order>
+        <label>Update Record</label>
+        <order>4</order>
         <outputs/>
         <section/>
         <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-02 04:06:39</sys_created_on>
         <sys_id>65de692c3b7ba610cb98111864e45a2b</sys_id>
-        <sys_mod_count>6</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:02:04</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:31</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=65de692c3b7ba610cb98111864e45a2b"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -640,7 +681,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label/>
         <mandatory>true</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_input_65de692c3b7ba610cb98111864e45a2b</name>
@@ -667,7 +708,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 04:06:39</sys_updated_on>
@@ -723,7 +764,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label/>
         <mandatory>true</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_input_65de692c3b7ba610cb98111864e45a2b</name>
@@ -750,7 +791,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 04:06:39</sys_updated_on>
@@ -807,7 +848,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>attempt_id</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_65de692c3b7ba610cb98111864e45a2b</name>
@@ -834,7 +875,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -890,7 +931,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>output_details</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_65de692c3b7ba610cb98111864e45a2b</name>
@@ -917,7 +958,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -973,7 +1014,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_details</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_65de692c3b7ba610cb98111864e45a2b</name>
@@ -1000,7 +1041,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1056,7 +1097,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_status</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_65de692c3b7ba610cb98111864e45a2b</name>
@@ -1083,7 +1124,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1139,7 +1180,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_reason</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">65de692c3b7ba610cb98111864e45a2b</model>
+        <model display_value="Update Record">65de692c3b7ba610cb98111864e45a2b</model>
         <model_id>65de692c3b7ba610cb98111864e45a2b</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_65de692c3b7ba610cb98111864e45a2b</name>
@@ -1166,7 +1207,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:03:37</sys_updated_on>
@@ -1197,9 +1238,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>132fee683b37e610cb98111864e45a2b</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1220,9 +1261,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>43b7323c3b33aa10cb98111864e45a40</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:03:37</sys_updated_on>
@@ -1243,9 +1284,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>572fee683b37e610cb98111864e45a2e</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1266,9 +1307,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>9b2fee683b37e610cb98111864e45a31</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1289,9 +1330,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>df2fee683b37e610cb98111864e45a34</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:47:45</sys_updated_on>
@@ -1307,18 +1348,18 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <icon/>
         <inputs/>
         <inputs/>
-        <label>REST step</label>
-        <order>2</order>
+        <label>GET Session Decision</label>
+        <order>3</order>
         <outputs/>
         <section/>
         <step_type display_value="REST">07a762fb47222200b4fad7527c9a7129</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:36:12</sys_created_on>
         <sys_id>cfa031583bbfe210cb98111864e45a31</sys_id>
-        <sys_mod_count>3</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 10:30:12</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:30</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=cfa031583bbfe210cb98111864e45a31"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1529,11 +1570,11 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:36:13</sys_created_on>
         <sys_id>17a031583bbfe210cb98111864e45a9c</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 10:30:12</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:08:57</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value>{"type":"ADV_NV","value":[{"name":"Content-Type","value":"application/json","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-AUTH-CLIENT","value":"044b2751-0d48-40ab-94cc-a17f87b315dc","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-HMAC-SIGNATURE","value":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
+        <value>{"type":"ADV_NV","value":[{"name":"Content-Type","value":"application/json","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-AUTH-CLIENT","value":"{{step[8b93841e-8136-4cec-9530-b9bafd981500].credential_value}}","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-HMAC-SIGNATURE","value":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>honor_duplicate_headers</field>
@@ -1638,7 +1679,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>Credential Value</label>
         <mandatory>false</mandatory>
         <max_length>255</max_length>
-        <model display_value="REST step">cfa031583bbfe210cb98111864e45a31</model>
+        <model display_value="GET Session Decision">cfa031583bbfe210cb98111864e45a31</model>
         <model_id>cfa031583bbfe210cb98111864e45a31</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_cfa031583bbfe210cb98111864e45a31</name>
@@ -1665,7 +1706,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 04:06:38</sys_updated_on>
@@ -1696,9 +1737,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>9fa031583bbfe210cb98111864e45a68</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:36:12</sys_updated_on>
@@ -1773,7 +1814,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 04:06:37</sys_updated_on>
@@ -1853,14 +1894,14 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 05:18:42</sys_created_on>
         <sys_id>8fb5705c3b33e210cb98111864e45af9</sys_id>
-        <sys_mod_count>87</sys_mod_count>
+        <sys_mod_count>91</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:14</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:30</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1940,14 +1981,14 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 05:18:42</sys_created_on>
         <sys_id>13b530903b73e210cb98111864e45a2c</sys_id>
-        <sys_mod_count>101</sys_mod_count>
+        <sys_mod_count>105</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:17</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:32</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2031,7 +2072,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:02:48</sys_updated_on>
@@ -2118,7 +2159,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:50:27</sys_updated_on>
@@ -2205,7 +2246,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:03:57</sys_updated_on>
@@ -2292,7 +2333,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:02:47</sys_updated_on>
@@ -2379,7 +2420,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 06:29:50</sys_updated_on>
@@ -2466,7 +2507,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:02:47</sys_updated_on>
@@ -2510,9 +2551,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>41de292c3b7ba610cb98111864e45abb</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 04:06:37</sys_updated_on>
@@ -2533,9 +2574,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>4bb5fc503b73e210cb98111864e45ac7</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 05:18:42</sys_updated_on>
@@ -2557,9 +2598,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>13b530903b73e210cb98111864e45a2b</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 05:18:42</sys_updated_on>
@@ -2580,9 +2621,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>3ecf6ee83b37e610cb98111864e45ad5</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:50:27</sys_updated_on>
@@ -2603,9 +2644,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>5d0605503b37e210cb98111864e45ab5</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 06:29:50</sys_updated_on>
@@ -2626,9 +2667,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>76cf6ee83b37e610cb98111864e45ae2</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:50:27</sys_updated_on>
@@ -2649,9 +2690,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>93b530903b73e210cb98111864e45a32</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 05:18:42</sys_updated_on>
@@ -2672,9 +2713,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>f6cf6ee83b37e610cb98111864e45ade</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:50:27</sys_updated_on>
@@ -2695,9 +2736,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>fecf6ee83b37e610cb98111864e45ace</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-02 08:50:27</sys_updated_on>
@@ -2709,17 +2750,17 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="VKYC Session Decision">8185f8103b73e210cb98111864e45a2f</action_id>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"816b69183b7fe210cb98111864e45a30","name":"plan","plan_signature":null}}</plan>
-        <snapshot>5fa010813bf3ea10f13f5fea26e45ae3</snapshot>
+        <snapshot>d52d15733b336a90f13f5fea26e45aa6</snapshot>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:13:08</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>816b69183b7fe210cb98111864e45a30</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 10:32:16</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:39</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2736,7 +2777,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <description/>
         <flow_priority/>
         <internal_name>vkyc_session_decision</internal_name>
-        <label_cache>[{"name":"{{action.session_id}}","label":"action➛session_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"bc843cc8-e38c-478e-b494-1e782258182c"}},{"name":"{{action.shared_secret}}","label":"action➛shared_secret","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"88bc22a0-a599-40c1-ac62-09f0233fc80e"}},{"name":"{{action.hashkey}}","label":"action➛hashKey","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","label":"step➛Get Session Decision Key➛hmackey","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8a9bd300-aba6-4366-adad-d4de6ee3f942"}},{"name":"{{step[cc83746e-9f88-4c20-9f1d-911c9a71c932].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].attempt_id}}","label":"step➛Get Session Decision➛attempt_id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"cd0b9f56-3414-4d00-b152-4e9059f7a1e5"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_status}}","label":"step➛Get Session Decision➛session_status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e2595c4a-5726-4e31-b962-233c8541ef2e"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].output_details}}","label":"step➛Get Session Decision➛output_details","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"45517cc8-88a0-4819-80ae-d490bcc64d80"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_reason}}","label":"step➛Get Session Decision➛session_reason","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6c378ac2-f928-4069-8412-756eb7403684"}}]</label_cache>
+        <label_cache>[{"name":"{{action.session_id}}","label":"action➛session_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"bc843cc8-e38c-478e-b494-1e782258182c"}},{"name":"{{action.shared_secret}}","label":"action➛shared_secret","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"string","uiUniqueId":"88bc22a0-a599-40c1-ac62-09f0233fc80e"}},{"name":"{{action.hashkey}}","label":"action➛hashKey","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{action.record_sys_id}}","label":"action➛record_sys_id","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","label":"step➛Get Session Decision Key➛hmackey","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"8a9bd300-aba6-4366-adad-d4de6ee3f942"}},{"name":"{{step[cc83746e-9f88-4c20-9f1d-911c9a71c932].response_body}}","label":"step➛GET Session Decision➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].attempt_id}}","label":"step➛Update Record➛attempt_id","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"cd0b9f56-3414-4d00-b152-4e9059f7a1e5"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_status}}","label":"step➛Update Record➛session_status","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"e2595c4a-5726-4e31-b962-233c8541ef2e"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].output_details}}","label":"step➛Update Record➛output_details","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"45517cc8-88a0-4819-80ae-d490bcc64d80"}},{"name":"{{step[c917ca34-161c-41ac-ad48-2c40b7829998].session_reason}}","label":"step➛Update Record➛session_reason","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"6c378ac2-f928-4069-8412-756eb7403684"}},{"name":"{{step[8b93841e-8136-4cec-9530-b9bafd981500].credential_value}}","label":"step➛Get Connection Info step➛Credential Value","type":"step","ref":"","reference_display":"","base_type":"password2","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
         <master>true</master>
         <name>VKYC Session Decision</name>
         <natlang/>
@@ -2749,15 +2790,15 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c46be5183b7fe210cb98111864e45a3c</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 04:04:11</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:34</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_snapshot>
@@ -2876,7 +2917,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <table>var__m_sys_hub_action_output_c46be5183b7fe210cb98111864e45a3c</table>
         <value/>
     </sys_element_mapping>
-    <sys_hub_step_instance action="delete_multiple" query="action=c46be5183b7fe210cb98111864e45a3c^sys_idNOT IN546be5183b7fe210cb98111864e45a77,a3d73a3c3b33aa10cb98111864e45a50,fbd73a3c3b33aa10cb98111864e45a98"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=c46be5183b7fe210cb98111864e45a3c^sys_idNOT IN546be5183b7fe210cb98111864e45a77,a3d73a3c3b33aa10cb98111864e45a50,fbd73a3c3b33aa10cb98111864e45a98,fc2dd1733b336a90f13f5fea26e45ae4"/>
     <sys_hub_step_instance action="INSERT_OR_UPDATE">
         <action display_value="VKYC Session Decision">c46be5183b7fe210cb98111864e45a3c</action>
         <cid>0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8</cid>
@@ -2887,17 +2928,17 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <icon/>
         <inputs/>
         <label>Get Session Decision Key</label>
-        <order>1</order>
+        <order>2</order>
         <outputs/>
         <section/>
         <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:13:04</sys_created_on>
         <sys_id>546be5183b7fe210cb98111864e45a77</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-01 09:13:05</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:35</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=546be5183b7fe210cb98111864e45a77"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3055,7 +3096,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:04</sys_updated_on>
@@ -3139,7 +3180,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:04</sys_updated_on>
@@ -3170,9 +3211,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>ac6be5183b7fe210cb98111864e45a94</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:05</sys_updated_on>
@@ -3188,18 +3229,18 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <icon/>
         <inputs/>
         <inputs/>
-        <label>REST step</label>
-        <order>2</order>
+        <label>GET Session Decision</label>
+        <order>3</order>
         <outputs/>
         <section/>
         <step_type display_value="REST">07a762fb47222200b4fad7527c9a7129</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-03 04:04:12</sys_created_on>
         <sys_id>a3d73a3c3b33aa10cb98111864e45a50</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 10:32:12</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:36</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=a3d73a3c3b33aa10cb98111864e45a50"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3410,11 +3451,11 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-03 04:04:13</sys_created_on>
         <sys_id>b7d73a3c3b33aa10cb98111864e45a90</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-03 10:32:12</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:36</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value>{"type":"ADV_NV","value":[{"name":"Content-Type","value":"application/json","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-AUTH-CLIENT","value":"044b2751-0d48-40ab-94cc-a17f87b315dc","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-HMAC-SIGNATURE","value":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
+        <value>{"type":"ADV_NV","value":[{"name":"Content-Type","value":"application/json","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-AUTH-CLIENT","value":"{{step[8b93841e-8136-4cec-9530-b9bafd981500].credential_value}}","attributes":{"omit_if_empty":false,"mandatory":false}},{"name":"X-HMAC-SIGNATURE","value":"{{step[0fcbbbbb-4e61-4b77-80a4-b6d4ec4447d8].hmackey}}","attributes":{"omit_if_empty":false,"mandatory":false}}]}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>honor_duplicate_headers</field>
@@ -3519,7 +3560,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>Credential Value</label>
         <mandatory>false</mandatory>
         <max_length>255</max_length>
-        <model display_value="REST step">a3d73a3c3b33aa10cb98111864e45a50</model>
+        <model display_value="GET Session Decision">a3d73a3c3b33aa10cb98111864e45a50</model>
         <model_id>a3d73a3c3b33aa10cb98111864e45a50</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_a3d73a3c3b33aa10cb98111864e45a50</name>
@@ -3546,7 +3587,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:13</sys_updated_on>
@@ -3577,9 +3618,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>6bd73a3c3b33aa10cb98111864e45a83</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:13</sys_updated_on>
@@ -3595,18 +3636,18 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <extended_outputs/>
         <icon/>
         <inputs/>
-        <label>Get Session Decision</label>
-        <order>3</order>
+        <label>Update Record</label>
+        <order>4</order>
         <outputs/>
         <section/>
         <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-03 04:04:13</sys_created_on>
         <sys_id>fbd73a3c3b33aa10cb98111864e45a98</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:26</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:36</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=fbd73a3c3b33aa10cb98111864e45a98"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3751,7 +3792,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>sys_parm</label>
         <mandatory>true</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_input_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -3778,7 +3819,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -3834,7 +3875,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>parameter</label>
         <mandatory>true</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_input_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -3861,7 +3902,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:13</sys_updated_on>
@@ -3918,7 +3959,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_reason</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -3945,7 +3986,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:15</sys_updated_on>
@@ -4001,7 +4042,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_status</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -4028,7 +4069,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4084,7 +4125,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>attempt_id</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -4111,7 +4152,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4167,7 +4208,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>output_details</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -4194,7 +4235,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4250,7 +4291,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <label>session_details</label>
         <mandatory>false</mandatory>
         <max_length>8000</max_length>
-        <model display_value="Get Session Decision">fbd73a3c3b33aa10cb98111864e45a98</model>
+        <model display_value="Update Record">fbd73a3c3b33aa10cb98111864e45a98</model>
         <model_id>fbd73a3c3b33aa10cb98111864e45a98</model_id>
         <model_table>sys_hub_step_instance</model_table>
         <name>var__m_sys_hub_step_ext_output_fbd73a3c3b33aa10cb98111864e45a98</name>
@@ -4277,7 +4318,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4308,9 +4349,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>0ce73a3c3b33aa10cb98111864e45ada</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:15</sys_updated_on>
@@ -4331,9 +4372,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>40e73a3c3b33aa10cb98111864e45ac1</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4354,9 +4395,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>84e73a3c3b33aa10cb98111864e45ac4</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
@@ -4377,9 +4418,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>c4e73a3c3b33aa10cb98111864e45ad7</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:15</sys_updated_on>
@@ -4400,15 +4441,56 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>c8e73a3c3b33aa10cb98111864e45ac7</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:14</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="VKYC Session Decision">c46be5183b7fe210cb98111864e45a3c</action>
+        <cid>8b93841e-8136-4cec-9530-b9bafd981500</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Get Connection Info step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Get Connection Info">95eeb235e7011010493520c343f6a983</step_type>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-12 05:09:35</sys_created_on>
+        <sys_id>fc2dd1733b336a90f13f5fea26e45ae4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-12 05:09:35</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=fc2dd1733b336a90f13f5fea26e45ae4"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>fc2dd1733b336a90f13f5fea26e45ae4</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>varunapriyan.k</sys_created_by>
+        <sys_created_on>2025-09-12 05:09:35</sys_created_on>
+        <sys_id>f02dd1733b336a90f13f5fea26e45aec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>varunapriyan.k</sys_updated_by>
+        <sys_updated_on>2025-09-12 05:09:35</sys_updated_on>
+        <value>873a29b03b2bea10cb98111864e45ad7</value>
+        <variable display_value="Connection Alias">7f64d24be7011010493520c343f6a999</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_95eeb235e7011010493520c343f6a983^id=fc2dd1733b336a90f13f5fea26e45ae4"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=fc2dd1733b336a90f13f5fea26e45ae4"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=fc2dd1733b336a90f13f5fea26e45ae4"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=fc2dd1733b336a90f13f5fea26e45ae4"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fc2dd1733b336a90f13f5fea26e45ae4"/>
     <sys_hub_action_input action="delete_multiple" query="model=c46be5183b7fe210cb98111864e45a3c^sys_idNOT IN0c6be5183b7fe210cb98111864e45a3f,9fd73a3c3b33aa10cb98111864e45a1c"/>
     <sys_hub_action_input action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -4473,14 +4555,14 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:13:03</sys_created_on>
         <sys_id>0c6be5183b7fe210cb98111864e45a3f</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:23</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:35</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4561,7 +4643,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:11</sys_updated_on>
@@ -4648,7 +4730,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -4735,7 +4817,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -4822,7 +4904,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:05</sys_updated_on>
@@ -4909,7 +4991,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -4996,7 +5078,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:15</sys_updated_on>
@@ -5083,7 +5165,7 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -5166,14 +5248,14 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_created_by>varunapriyan.k</sys_created_by>
         <sys_created_on>2025-09-01 09:13:06</sys_created_on>
         <sys_id>f46b29183b7fe210cb98111864e45a8b</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
-        <sys_updated_on>2025-09-04 11:04:26</sys_updated_on>
+        <sys_updated_on>2025-09-12 05:09:36</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -5214,9 +5296,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>8c6be5183b7fe210cb98111864e45a6b</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:03</sys_updated_on>
@@ -5237,9 +5319,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>97d73a3c3b33aa10cb98111864e45a20</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:12</sys_updated_on>
@@ -5261,9 +5343,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>10e77a3c3b33aa10cb98111864e45a3d</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -5284,9 +5366,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>246b29183b7fe210cb98111864e45a54</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:05</sys_updated_on>
@@ -5307,9 +5389,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>58e73a3c3b33aa10cb98111864e45aeb</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:15</sys_updated_on>
@@ -5330,9 +5412,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>a0e77a3c3b33aa10cb98111864e45a56</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -5353,9 +5435,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>e8e77a3c3b33aa10cb98111864e45a45</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-03 04:04:16</sys_updated_on>
@@ -5376,9 +5458,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>f46b29183b7fe210cb98111864e45a8a</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:05</sys_updated_on>
@@ -5399,9 +5481,9 @@ var key = gs.getProperty("x_vuram_fcc_kyc_0.Veriff_SS");&#13;
         <sys_id>fc6b29183b7fe210cb98111864e45a90</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="Veriff Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Veriff Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_update_name/>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
         <sys_updated_on>2025-09-01 09:13:06</sys_updated_on>

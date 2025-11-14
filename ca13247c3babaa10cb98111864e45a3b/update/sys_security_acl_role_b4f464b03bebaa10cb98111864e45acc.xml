@@ -6,9 +6,9 @@
         <sys_id>b4f464b03bebaa10cb98111864e45acc</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>x_vuram_fcc_kyc_0_api_logs.x_vuram_fcc_kyc_0.admin</sys_name>
-        <sys_package display_value="FCC KYC Video KYC" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
+        <sys_package display_value="Veriff" source="x_vuram_fcc_kyc_0">ca13247c3babaa10cb98111864e45a3b</sys_package>
         <sys_policy/>
-        <sys_scope display_value="FCC KYC Video KYC">ca13247c3babaa10cb98111864e45a3b</sys_scope>
+        <sys_scope display_value="Veriff">ca13247c3babaa10cb98111864e45a3b</sys_scope>
         <sys_security_acl display_value="x_vuram_fcc_kyc_0_api_logs">a0f464b03bebaa10cb98111864e45ac5</sys_security_acl>
         <sys_update_name>sys_security_acl_role_b4f464b03bebaa10cb98111864e45acc</sys_update_name>
         <sys_updated_by>varunapriyan.k</sys_updated_by>
