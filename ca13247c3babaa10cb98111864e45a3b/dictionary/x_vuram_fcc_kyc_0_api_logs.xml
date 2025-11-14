@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="34e4a0b03bebaa10cb98111864e45a2a" label="API Logs" max_length="40" name="x_vuram_fcc_kyc_0_api_logs" type="collection">
+        <element label="API Name" max_length="40" name="api_name" type="string"/>
+        <element label="Method" max_length="40" name="method" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Request Body" max_length="40" name="request_body" type="string"/>
+        <element label="Response Body" max_length="40" name="response_body" type="string"/>
+        <element label="Session ID" max_length="40" name="session_id" type="string"/>
+        <element label="Status Code" max_length="40" name="status_code" type="string"/>
+        <element default="javascript:current.getTableName();" dynamic_default_value="b5cb83a85f220100a9ad2572f2b4773c" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
+        <element label="URL" max_length="1024" name="url" type="url"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

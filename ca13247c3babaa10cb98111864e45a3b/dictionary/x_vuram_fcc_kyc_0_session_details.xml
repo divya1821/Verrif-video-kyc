@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="91436c7c3babaa10cb98111864e45a22" label="Session Details" max_length="40" name="x_vuram_fcc_kyc_0_session_details" type="collection">
+        <element label="Attempt ID" max_length="40" name="attempt_id" type="string"/>
+        <element label="Document ID Number" max_length="40" name="document_id_number" type="string"/>
+        <element label="Document ID Type" max_length="40" name="document_id_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Person Name" max_length="40" name="person_name" type="string"/>
+        <element label="Session ID" max_length="40" name="session_id" type="string"/>
+        <element label="Status" max_length="40" name="status" type="string"/>
+        <element default="javascript:current.getTableName();" dynamic_default_value="b5cb83a85f220100a9ad2572f2b4773c" label="Class" max_length="80" name="sys_class_name" type="sys_class_name" use_dynamic_default="true"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
